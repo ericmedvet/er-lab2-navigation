@@ -28,9 +28,12 @@ $arena3 = ds.arena.prepared(
   targetYRange = m.range(min = 0.9; max = 0.95)
 )
 
+$seeds = [1:1:3]
+$nOfEvals = 1000
+
 ea.experiment(
-  runs = (randomGenerator = (seed = [1:1:3]) * [m.defaultRG()])
-  * (solver = (stop = ea.sc.nOfQualityEvaluations(n = 1000))
+  runs = (randomGenerator = (seed = $seeds) * [m.defaultRG()])
+  * (solver = (stop = ea.sc.nOfQualityEvaluations(n = $nOfEvals))
   * (representation = [ea.representation.doubleString()])
   * (mapper = [
     ea.mapper.dsToParametrized(name = "mlp"; parametrized = ds.num.mlp(innerLayers = [8]))
