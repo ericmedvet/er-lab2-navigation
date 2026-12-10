@@ -8,12 +8,15 @@ Suppose you want to answer this *research question*:
 > Is the impact of the (increasing) environment complexity the same or different for the tasks of target-reaching and area coverage?
 
 Try to:
-1. sketch a way of presenting a quantitative answer to the question: ideally, one or more plots
-2. sketch the design of an experiment useful for collecting the data backing the quantitative answer (i.e., the plot)=
-3. define all the details of the experiments, namely
+1. sketch a **way of presenting a quantitative answer** to the question: ideally, one or more plots
+2. sketch the **design of an experiment** useful for collecting the data backing the quantitative answer (i.e., the plot)
+3. define **all the details** of the experiments, namely
   - problem/task related parameters and details
   - evolutionary algorithms and its parameters
   - representation
+  
+Bonus assignment:
+- invent a rationale for the research question
 
 ## Possible solution
 
@@ -21,7 +24,7 @@ Try to:
 - JDK 25
 - Maven 
 - Git
-- JGEA 2.8.2-SNAPSHOT
+- [JGEA](https://github.com/ericmedvet/jgea) 2.8.2-SNAPSHOT
 
 ### Getting JGEA
 For the latter, you can obtain the executable artifact `jgea.jar` (the only artifact you need) this way.
@@ -40,5 +43,8 @@ java -jar jgea/io.github.ericmedvet.jgea.experimenter/target/jgea.jar -v -nt 16 
 
 Set the `-nt` parameter (**n**umber of **t**hreads) to a value suitable to your machine.
 
+#### The experiment
 The `navigation.txt` file describes the experiment: what EAs to execute, on what problems, with what parameters, what to save at the end, and what to show while it is running.
 Possibly change the values for the `$seeds` and `$nOfEvals = 1000` parameters.
+
+More info about the available constructs are visible [here](https://github.com/ericmedvet/jgea/blob/develop/assets/builder-help.md).
