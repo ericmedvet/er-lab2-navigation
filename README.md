@@ -11,9 +11,9 @@ Try to:
 1. sketch a **way of presenting a quantitative answer** to the question: ideally, one or more plots
 2. sketch the **design of an experiment** useful for collecting the data backing the quantitative answer (i.e., the plot)
 3. define **all the details** of the experiments, namely
-  - problem/task related parameters and details
-  - evolutionary algorithms and its parameters
-  - representation
+    - problem/task related parameters and details
+    - evolutionary algorithms and its parameters
+    - representation
   
 Bonus assignment:
 - invent a rationale for the research question
