@@ -26,7 +26,7 @@ Bonus assignment:
 - Git
 - [JGEA](https://github.com/ericmedvet/jgea) 2.8.2-SNAPSHOT
 
-### Getting JGEA
+### Step 1: getting JGEA
 For the latter, you can obtain the executable artifact `jgea.jar` (the only artifact you need) this way.
 First, clone and build it:
 ```bash
@@ -35,10 +35,16 @@ cd jgea
 mvn clean package -U
 ```
 
-### Running the exp
-Then, copy the `.jar` in this directory (assuming you put jgea in `../jgea`): 
+### Step  2: clone this repo
+Move to a different folder than the one where you put jgea (as it is already "versioned" by git) and clone this repo:
 ```bash
-java -jar jgea/io.github.ericmedvet.jgea.experimenter/target/jgea.jar -v -nt 16 -f navigation.txt
+git clone https://github.com/ericmedvet/er-lab2-navigation.git
+```
+
+### Running the exp
+Move inside the er-lab2-navigation you just created, then run this command (assuming you put jgea in `../jgea`): 
+```bash
+java -jar ../jgea/io.github.ericmedvet.jgea.experimenter/target/jgea.jar -v -nt 16 -f navigation.txt
 ```
 
 Set the `-nt` parameter (**n**umber of **t**hreads) to a value suitable to your machine.
