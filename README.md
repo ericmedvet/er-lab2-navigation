@@ -45,6 +45,6 @@ Set the `-nt` parameter (**n**umber of **t**hreads) to a value suitable to your 
 
 #### The experiment
 The `navigation.txt` file describes the experiment: what EAs to execute, on what problems, with what parameters, what to save at the end, and what to show while it is running.
-Possibly change the values for the `$seeds` and `$nOfEvals = 1000` parameters.
+Possibly change the values for the `$seeds` and `$nOfEvals` parameters.
 
 More info about the available constructs are visible [here](https://github.com/ericmedvet/jgea/blob/develop/assets/builder-help.md).
