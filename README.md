@@ -26,7 +26,7 @@ Bonus assignment:
 - Git
 - [JGEA](https://github.com/ericmedvet/jgea) 2.8.2-SNAPSHOT
 
-### Step 1: getting JGEA
+### Step 1: get and build JGEA
 For the latter, you can obtain the executable artifact `jgea.jar` (the only artifact you need) this way.
 First, clone and build it:
 ```bash
@@ -41,7 +41,7 @@ Move to a different folder than the one where you put jgea (as it is already "ve
 git clone https://github.com/ericmedvet/er-lab2-navigation.git
 ```
 
-### Running the exp
+### Step 3: run the expperiment
 Move inside the er-lab2-navigation you just created, then run this command (assuming you put jgea in `../jgea`): 
 ```bash
 java -jar ../jgea/io.github.ericmedvet.jgea.experimenter/target/jgea.jar -v -nt 16 -f navigation.txt
@@ -49,7 +49,7 @@ java -jar ../jgea/io.github.ericmedvet.jgea.experimenter/target/jgea.jar -v -nt 
 
 Set the `-nt` parameter (**n**umber of **t**hreads) to a value suitable to your machine.
 
-#### The experiment
+#### The experiment file
 The `navigation.txt` file describes the experiment: what EAs to execute, on what problems, with what parameters, what to save at the end, and what to show while it is running.
 Possibly change the values for the `$seeds` and `$nOfEvals` parameters.
 
