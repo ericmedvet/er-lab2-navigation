@@ -41,7 +41,7 @@ Move to a different folder than the one where you put jgea (as it is already "ve
 git clone https://github.com/ericmedvet/er-lab2-navigation.git
 ```
 
-### Step 3: run the expperiment
+### Step 3: run the experiment
 Move inside the er-lab2-navigation you just created, then run this command (assuming you put jgea in `../jgea`): 
 ```bash
 java -jar ../jgea/io.github.ericmedvet.jgea.experimenter/target/jgea.jar -v -nt 16 -f navigation.txt
